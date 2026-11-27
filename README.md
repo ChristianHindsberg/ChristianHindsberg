@@ -1,7 +1,7 @@
 ## Christian Hindsberg
 
-W&L Quantitative Economics + Computer Science.
-Quant, ML and FPGA research: market microstructure, decision latency and models tested out of sample.
+W&L Economics + Computer Science.
+
 
 [LinkedIn](https://www.linkedin.com/in/christian-hindsberg)
 
